@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual To-Do List</title>
+  <link rel="stylesheet" href="timesheet.css">
+</head>
+
+<body>
+  <div class="top-bar">
+    <div class="title">Ganesh's Timesheet</div>
+    <button class="login-btn" onclick="openModal()">Login / Signup</button>
+  </div>
+  <div class="content">
+    <div class="sidebar">
+      <h2>Menu</h2>
+      <button>Add Task</button>
+      
+      <button>Today</button>
+      <button>Filters & Labels</button>
+      <h2>Other Activities</h2>
+      <button onclick="showInfo('exercise')">Exercise</button>
+      <button onclick="showInfo('fun')">Fun Time</button>
+      <button onclick="showInfo('sleep')">Sleep Alarm</button>
+    </div>
+    <div class="main">
+      <div id="infoSection"></div>
+      <h1>Today</h1>
+      <div class="task-form">
+        <input type="text" id="taskName" placeholder="Enter your task">
+        <input type="time" id="taskTime">
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <div id="taskList">
+        <p>No tasks yet.</p>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()">X</button>
+      <h2>Login / Signup</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <button onclick="signup()">Signup</button>
+    </div>
+  </div>
+
+  <script src="timesheet.js"></script>
+</body>
+</html>
